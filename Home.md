@@ -8,4 +8,4 @@ O aplicativo tem como ideia principal ser um guia turístico para a cidade de Gu
 
 
 # Relevância do tema
-O site tem por finalidade mostrar um pouco mais do que é Guarujá e valorizar os demais locais e pontos turísticos comumente visitados, além disso, dando várias opções para hospedagem na cidade. 
+O site tem por objetivo mostrar um pouco mais do que é Guarujá e valorizar os demais locais e pontos turísticos da cidade, afim de tornar a sua viagem uma experiência inesquecível, além disso, dando várias opções para hospedagem na cidade. 
