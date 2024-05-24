@@ -7,5 +7,5 @@ E onde se situa esses dois ícones é uma barra de acesso, sendo um widget AppBa
 
 
 
-![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/1204715f-a906-4a8d-aa91-d5101f3f8b1c)
-![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/3196e00e-c3b7-472d-9a88-35cd4235b0cb)
+![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/28020ee4-069f-4e56-986e-2a864994a862)
+![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/56609aa0-1944-4b6e-8776-bca62dd4abf2)
