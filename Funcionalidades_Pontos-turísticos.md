@@ -10,3 +10,4 @@ Text: style;
 launchURL: launch(url)
 
 ![tela curiosidades](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/22ed4fe8-4cef-4656-83af-c193af46eb8f)
+![tela curiosidades (1)](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/c210a991-1594-4df2-8e21-540d3d6ff0c9)
