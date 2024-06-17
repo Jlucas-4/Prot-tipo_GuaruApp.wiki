@@ -1,0 +1,6 @@
+# Desenvolvimento
+O desenvolvimento em si do aplicativo foi bem divido, a tela inicial ficou na minha responsabilidade (João Lucas) e a tela dos pontos turísticos ficou na responsabilidade de meu colega Kalleo, ambos encontramos dificuldades durante o processo, porém, o material disponibilizado do Github da professora Aline auxiliou bastante no desenvolvimento. O botão do "Pontos Turísticos" não ficou conforme o esperado do protótipo, por isso decidimos não incluir o outro botão que teoricamente navegaria para a página de "Hotéis/ Pousadas", esperando o retorno do professor de como podemos lidar com essa situação.
+
+
+# Funcionalidades
+O app manteve bem fiel ao protótipo do figma, porém ouve alguns imprevistos na parte da criação do botão que direciona aos Pontos turísticos, oque não afetou a funcionalidade em si, mas o visual ficou diferente do esperado.
