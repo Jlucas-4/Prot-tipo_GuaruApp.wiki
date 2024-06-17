@@ -8,7 +8,10 @@ O desenvolvimento em si do aplicativo foi bem divido, a tela inicial ficou na mi
 
 (TELA DOS PONTOS TURÍSTICOS)
 
-![image]
+![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/22ed4fe8-4cef-4656-83af-c193af46eb8f)
+![image](https://github.com/Jlucas-4/Prot-tipo_GuaruApp/blob/main/TELA%20PONTOS.png)
+
+https://github.com/Jlucas-4/Prot-tipo_GuaruApp/assets/150795880/f511ec29-10b6-4b82-89e5-3f12d08db8fb
 
 # Funcionalidades
 O app manteve bem fiel ao protótipo do figma, porém ouve alguns imprevistos na parte da criação do botão que direciona aos Pontos turísticos, oque não afetou a funcionalidade em si, mas o visual ficou diferente do esperado.
